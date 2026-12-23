@@ -1,0 +1,52 @@
+{
+  "warehouse_name": "Smart Warehouse - Robot Pengambil Barang Gudang",
+  "grid_legend": {
+    "-1": "Rak permanen (rintangan / tidak dapat dilewati)",
+    "1": "Lorong kosong (biaya rendah)",
+    "3": "Lorong sibuk / area forklift (biaya sedang)",
+    "5": "Area cold storage / lantai licin (biaya tinggi)"
+  },
+  "grid": [
+    [1,  1,  1,  1,  1,  1,  1,  1,  1,  1,  1,  1,  1,  1,  1,  1],
+    [1,  1, -1, -1,  1,  1,  3,  3,  3,  3,  1,  1, -1, -1,  1,  1],
+    [1,  1, -1, -1,  1,  1,  5,  5,  5,  3,  1,  1, -1, -1,  1,  1],
+    [1,  1,  1,  1,  1,  1,  5,  5,  5,  3,  1,  1,  1,  1,  1,  1],
+    [1,  1,  1,  1,  3,  3,  3,  5,  5,  1,  1,  1,  1,  1,  1,  1],
+    [1, -1, -1,  1,  3, -1, -1,  1,  1,  1, -1, -1,  3,  3,  1,  1],
+    [1, -1, -1,  1,  3, -1, -1,  1,  1,  1, -1, -1,  3,  3,  1,  1],
+    [1,  1,  1,  1,  1,  1,  1,  1,  3,  3,  1,  1,  1,  1,  1,  1],
+    [1,  1,  3,  3,  3,  1,  1,  1,  3,  5,  5,  5,  1,  1,  1,  1],
+    [1,  1,  3,  5,  5,  5,  1,  1,  1,  5,  5,  5,  1, -1, -1,  1],
+    [1,  1,  3,  5,  5,  5,  1, -1, -1,  1,  1,  1,  1, -1, -1,  1],
+    [1,  1,  1,  1,  1,  1,  1, -1, -1,  1,  3,  3,  1,  1,  1,  1],
+    [1, -1, -1,  1,  1,  1,  1,  1,  1,  1,  3,  3,  1,  1,  1,  1],
+    [1, -1, -1,  1,  3,  3,  1,  1,  1,  1,  1,  1,  1, -1, -1,  1],
+    [1,  1,  1,  1,  3,  3,  1,  1,  1,  1,  1,  1,  1, -1, -1,  1],
+    [1,  1,  1,  1,  1,  1,  1,  1,  1,  1,  1,  1,  1,  1,  1,  1]
+  ],
+  "start": {
+    "id": "DOCK",
+    "name": "Stasiun Dock / Charging",
+    "pos": [0, 0]
+  },
+  "items": [
+    {"id": "R1", "name": "Elektronik Kecil", "pos": [1, 4], "deadline_sisa": 4.0, "sensitivitas": 8.0},
+    {"id": "R2", "name": "Obat Dingin",      "pos": [2, 10], "deadline_sisa": 2.0, "sensitivitas": 9.5},
+    {"id": "R3", "name": "Peralatan Dapur",  "pos": [4, 14], "deadline_sisa": 18.0, "sensitivitas": 3.0},
+    {"id": "R4", "name": "Buku & Kertas",    "pos": [7, 2], "deadline_sisa": 20.0, "sensitivitas": 1.5},
+    {"id": "R5", "name": "Produk Kaca",      "pos": [8, 12], "deadline_sisa": 6.0, "sensitivitas": 9.0},
+    {"id": "R6", "name": "Pakaian",          "pos": [11, 5], "deadline_sisa": 14.0, "sensitivitas": 2.0},
+    {"id": "R7", "name": "Komponen PC",      "pos": [12, 12], "deadline_sisa": 3.5, "sensitivitas": 8.5},
+    {"id": "R8", "name": "Makanan Kering",   "pos": [14, 7], "deadline_sisa": 11.0, "sensitivitas": 4.5}
+  ],
+  "ga_params": {
+    "population_size": 80,
+    "generations": 120,
+    "crossover_rate": 0.85,
+    "mutation_rate": 0.2,
+    "tournament_k": 3,
+    "elitism_count": 2,
+    "seed": 42
+  },
+  "fuzzy_weight_alpha": 0.08
+}
