@@ -22,6 +22,14 @@ python game_gui.py
 - `X`: simpan diagram saat ini
 - `R`: mulai ulang | `Esc`: keluar
 
+## Tujuan Pengembangan
+
+- Menerapkan algoritma pencarian pada lingkungan berbentuk grid.
+- Menggunakan Logika Fuzzy untuk menentukan prioritas penanganan ancaman.
+- Menerapkan Genetic Algorithm untuk optimasi pemilihan target.
+- Membandingkan algoritma pencarian melalui eksperimen.
+- Memvisualisasikan proses pengambilan keputusan AI dalam game.
+
 ## Struktur Berkas
 ```
 smart_warehouse_night_shift_diagram/
@@ -34,6 +42,6 @@ smart_warehouse_night_shift_diagram/
 ├── genetic_algorithm.py                     # Implementasi mandiri GA & Brute Force
 ├── config.json                              # Konfigurasi peta & parameter
 ├── requirements.txt                         # Daftar library Python
-├── Laporan_Smart_Warehouse_Night_Shift.docx # Laporan Tugas Besar siap kumpul
+├── Laporan_Smart_Warehouse_Night_Shift.docx # Laporan Tugas Besar 
 └── outputs/                                 # Hasil eksperimen & screenshot game
 ```
